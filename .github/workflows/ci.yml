@@ -1,14 +1,9 @@
 name: ci
 
-on:
-  push:
-    branches:
-      - main
-      - master
-
+on: push
 jobs:
   ci:
-    runs-on: ${{ matrix.os }}
+    runs-on: puzl-ubuntu-latest
 
     strategy:
       matrix:
